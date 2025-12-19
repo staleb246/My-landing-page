@@ -1,0 +1,100 @@
+
+
+
+
+body{
+    background-color: #FFFBEA;
+    color :aliceblue
+}
+
+nav, header, section, footer {
+    position: relative;
+    width: 3000 px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.rencontre{
+    width: 100%;
+}
+.cartepostale{
+    width: 100%;
+}
+
+header h1{
+    position: absolute;
+    top: 50%;       /* position verticale */
+    left: 50%;      /* position horizontale */
+    transform: translate(-50%, -50%); /* centre le texte */
+
+    color: #F6C71C;
+    font: size 75pt ;
+}
+h1{
+    color: #f3d244;
+}
+
+
+.firstpage {
+    width: 100%;
+}
+
+section {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.secondpage, .thirdpage {
+    display: block;   /* élimine l’espace inline sous les images */
+    width: 100%;      /* si tu veux qu'elles couvrent toute la largeur */
+}
+
+.secondpage {
+    width: 100%;
+}
+
+.thirdpage {
+    width: 100%;
+    white-space: 0px;
+}
+.cta-button {
+    display: block;
+    position: absolute;
+    left: 79%;
+    top: 54%;
+    z-index : 999;
+    text-align: center;
+    color: #633422;
+    font-size: large;
+    
+
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+    font-size: 20px;
+    color: #633422;
+}
+
+
+
+
+footer{
+    
+    text-align: center;
+    color: #f3d244;
+    font-size: 10pt;
+}
+.bloc-texte {
+    position: absolute;
+    top :50;
+    text-align: center; 
+}
+
+.rectangle {
+    width: 1300PX;        /* largeur du rectangle */
+    height: 100px;        /* hauteur du rectangle */
+    background-color: #512f19; /* couleur du rectangle */
+    margin: 15px auto 0; /* centre le rectangle */
+    
+}
+
